@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.xn--nanocloud-yi5p512l.com/sitemap.xml
